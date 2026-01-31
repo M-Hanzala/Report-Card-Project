@@ -12,7 +12,7 @@
 body {
     background-image: url(./assets/Exam\ Img.avif);
     background-repeat: no-repeat;
-    background-size: 1440px 641px;
+    background-size: 100% 100%;
     background-position: center;
     background-attachment: fixed;
     height: 100vh;
@@ -156,7 +156,11 @@ body {
     padding-left: 10px;
 }
 
-.semester-1 {
+.semester-1,
+.semester-2,
+.semester-3,
+.semester-4,
+.semester-5 {
     background-color: var(--theme-color);
     color: white;
     width: auto;
@@ -165,22 +169,52 @@ body {
     margin: 20px 10px;
 }
 
-.semester-1-table {
-    border-collapse: separate;
-    border-spacing: 30px 0px;
+.table-wrapper {
     display: flex;
     justify-content: center;
     margin: 20px 10px;
 }
 
-.semester-1-table th {
+.semester-1-table,
+.semester-2-table,
+.semester-3-table,
+.semester-4-table,
+.semester-5-table {
+    border-collapse: separate;
+    border-spacing: 30px 0px;
+}
+
+.semester-1-table th,
+.semester-2-table th,
+.semester-3-table th,
+.semester-4-table th,
+.semester-5-table th {
     background-color: var(--theme-color);
     color: white;
     border-radius: 5px;
 }
 
 .semester-1-table th,
-.semester-1-table td {
+.semester-1-table td,
+.semester-2-table th,
+.semester-2-table td,
+.semester-3-table th,
+.semester-3-table td,
+.semester-4-table th,
+.semester-4-table td,
+.semester-5-table th,
+.semester-5-table td {
     padding: 10px;
     text-align: center;
+}
+
+.semester-1-results,
+.semester-2-results,
+.semester-3-results,
+.semester-4-results,
+.semester-5-results {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 10px;
 }
